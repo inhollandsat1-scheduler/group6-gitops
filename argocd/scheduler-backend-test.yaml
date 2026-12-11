@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: scheduler-backend-test
+  namespace: env-group6-argocd
+spec:
+  project: paas-env-group6
+  source:
+    repoURL: https://github.com/WesleyAmo/group6-gitops.git
+    targetRevision: main
+    path: apps/scheduler-backend
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: env-group6-test
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true

@@ -1,0 +1,8 @@
+# Entry point for Argo CD. The PaaS argocd capability (git_url in
+# bhr-paas/cluster/env-group6.yaml) applies what this file lists:
+# one Argo CD Application per thing we deploy.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - argocd/scheduler-backend-test.yaml

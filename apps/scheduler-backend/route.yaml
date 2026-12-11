@@ -1,0 +1,16 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: scheduler-backend
+spec:
+  host: scheduler-backend-env-group6-test.apps.inholland-minor.openshift.eu
+  to:
+    kind: Service
+    name: scheduler-backend
+    weight: 100
+  port:
+    targetPort: http
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect
+  wildcardPolicy: None
