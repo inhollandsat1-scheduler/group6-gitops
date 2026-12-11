@@ -6,7 +6,7 @@ metadata:
 spec:
   project: paas-env-group6
   source:
-    repoURL: https://github.com/WesleyAmo/group6-gitops.git
+    repoURL: https://github.com/inhollandsat1-scheduler/group6-gitops.git
     targetRevision: main
     path: apps/scheduler-backend
   destination:
